@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studio Bella</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', sans-serif;
+}
+
+body{
+background:#f8f5f2;
+color:#333;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:#fff;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+z-index:1000;
+}
+
+nav h2{
+color:#c2185b;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:20px;
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#c2185b;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+background:rgba(255,255,255,0.85);
+padding:40px;
+border-radius:10px;
+}
+
+.hero h1{
+font-size:3rem;
+color:#c2185b;
+}
+
+.hero p{
+margin-top:15px;
+font-size:1.2rem;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 30px;
+background:#c2185b;
+color:#fff;
+text-decoration:none;
+border-radius:30px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#e91e63;
+}
+
+/* SECTION */
+
+.section{
+padding:100px 40px;
+text-align:center;
+}
+
+.section h2{
+font-size:2.5rem;
+margin-bottom:50px;
+color:#c2185b;
+}
+
+/* SERVIÇOS */
+
+.servicos{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+}
+
+.card{
+background:#fff;
+width:260px;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.price{
+color:#c2185b;
+font-weight:bold;
+margin-top:10px;
+}
+
+/* GALERIA */
+
+.galeria{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+}
+
+.galeria img{
+width:250px;
+height:250px;
+object-fit:cover;
+border-radius:10px;
+}
+
+/* DEPOIMENTOS */
+
+.depoimentos{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+}
+
+.depo{
+background:#fff;
+padding:20px;
+width:300px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+font-size:14px;
+}
+
+/* FOOTER */
+
+footer{
+background:#c2185b;
+color:#fff;
+padding:40px;
+text-align:center;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25d366;
+color:#fff;
+padding:15px 20px;
+text-decoration:none;
+font-weight:bold;
+border-radius:50px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+.hero h1{
+font-size:2rem;
+}
+nav{
+flex-direction:column;
+gap:10px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>Studio Bella</h2>
+<ul>
+<li><a href="#">Início</a></li>
+<li><a href="#">Serviços</a></li>
+<li><a href="#">Contato</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Realçando sua beleza natural</h1>
+<p>Especialistas em transformar autoestima em confiança ✨</p>
+<a href="https://wa.me/5511999999999" class="btn">Agendar Horário</a>
+</div>
+</section>
+
+<section class="section">
+<h2>Nossos Serviços</h2>
+<div class="servicos">
+
+<div class="card">
+<h3>Corte Feminino</h3>
+<p>Estilo personalizado para valorizar seu visual.</p>
+<div class="price">A partir de R$ 80</div>
+</div>
+
+<div class="card">
+<h3>Escova & Finalização</h3>
+<p>Brilho e movimento para qualquer ocasião.</p>
+<div class="price">A partir de R$ 60</div>
+</div>
+
+<div class="card">
+<h3>Coloração</h3>
+<p>Técnicas modernas e produtos profissionais.</p>
+<div class="price">A partir de R$ 150</div>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h2>Galeria</h2>
+<div class="galeria">
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9">
+<img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e">
+<img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8">
+<img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330">
+</div>
+</section>
+
+<section class="section">
+<h2>O que nossas clientes dizem</h2>
+<div class="depoimentos">
+
+<div class="depo">
+“Melhor salão da cidade! Atendimento impecável.”
+</div>
+
+<div class="depo">
+“Saí me sentindo maravilhosa, super recomendo!”
+</div>
+
+<div class="depo">
+“Profissionais incríveis e ambiente lindo.”
+</div>
+
+</div>
+</section>
+
+<footer>
+📍 Rua Exemplo, 123 - Centro <br>
+📞 (11) 99999-9999 <br><br>
+© 2026 Studio Bella - Todos os direitos reservados.
+</footer>
+
+<a href="https://wa.me/5511999999999" class="whatsapp">WhatsApp</a>
+
+</body>
+</html>
